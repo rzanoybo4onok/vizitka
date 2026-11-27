@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дарья Прокопова — веб-разработчик</title>
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+   
+    <nav class="navbar navbar-expand fixed-top custom-nav">
+        <div class="container-fluid px-4">
+            
+            <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="navbarNavAltMarkup">
+                <div class="offcanvas-header border-bottom border-secondary">
+                    <h5 class="offcanvas-title serif-text" id="offcanvasNavbarLabel">Навигация</h5>
+                   
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="nav flex-column gap-3">
+                        <li class="nav-item"><a class="nav-link text-white fs-4 text-uppercase" href="#projects">01 / Проекты</a></li>
+                        <li class="nav-item"><a class="nav-link text-white fs-4 text-uppercase" href="#about">02 / Обо мне</a></li>
+                        <li class="nav-item"><a class="nav-link text-white fs-4 text-uppercase" href="#contact">03 / Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center justify-content-center text-center">
+      
+        <div class="hero-overlay"></div>
+        <div class="hero-content position-relative z-1 px-3">
+            <h1 class="display-1 serif-title mb-3">Design<br><span class="fst-italic">Anonymity</span></h1>
+            <p class="lead text-light mb-5 text-uppercase tracking-widest">Веб-разработчик & Дизайнер</p>
+            <a href="#projects" class="btn btn-outline-light rounded-0 px-5 py-3 text-uppercase tracking-wide">Смотреть работы</a>
+        </div>
+    </header>
+
+   
+    <section id="projects" class="container py-5 mt-5">
+        <div class="row mb-5 border-bottom border-dark pb-3">
+            <div class="col-12">
+                <h2 class="serif-title text-uppercase fs-2">[01] Избранные проекты</h2>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+           
+            <div class="col-md-6">
+                <div class="card custom-card bg-transparent border-dark rounded-0 h-100">
+                    
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop" class="card-img-top grayscale-img" alt="Проект 1">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="card-title serif-text fst-italic m-0">Object</h4>
+                            <span class="badge border border-dark text-dark rounded-0">HTML/CSS</span>
+                        </div>
+                        <p class="card-text text-secondary font-monospace small">Деконструкция привычного. Поиск сути вещей, избавление от поверхностных смыслов.</p>
+                        <a href="#" class="btn btn-link text-dark p-0 text-decoration-none text-uppercase tracking-wide mt-3">Изучить протокол →</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6">
+                <div class="card custom-card bg-transparent border-dark rounded-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1000&auto=format&fit=crop" class="card-img-top grayscale-img" alt="Проект 2">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="card-title serif-text fst-italic m-0">Process</h4>
+                            <span class="badge border border-dark text-dark rounded-0">JS/React</span>
+                        </div>
+                        <p class="card-text text-secondary font-monospace small">Ценность заключается в методе. Мы разоблачаем сцены и детали, превращая творческий процесс в главный артефакт.</p>
+                        <a href="#" class="btn btn-link text-dark p-0 text-decoration-none text-uppercase tracking-wide mt-3">Изучить протокол →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="about" class="container py-5 mt-5 mb-5">
+        <div class="row align-items-center border-top border-dark pt-5">
+            <div class="col-md-4 mb-4 mb-md-0 text-center">
+                <span class="avatar-wrapper d-inline-block">
+                   
+                    <img class="avatar-img grayscale-img img-fluid border border-dark p-2" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=500&auto=format&fit=crop" alt="Дарья Прокопова">
+                </span>
+            </div>
+            <div class="col-md-8 ps-md-5">
+                <h2 class="serif-title fs-1 mb-4">Обо мне</h2>
+                <p class="font-monospace text-secondary lh-lg">
+                    Привет. Я Дарья. Я начинающий специалист в сфере IT.
+                </p>
+                <div class="mt-4">
+                    <span class="text-uppercase tracking-widest small fw-bold border-bottom border-dark pb-1">Навыки:</span>
+                    <p class="mt-2 font-monospace">HTML / CSS / 1С / JavaScript / Bootstrap / Figma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-dark text-white py-5 mt-5">
+        <div class="container text-center">
+            <h2 class="serif-title fs-2 mb-4">Связаться со мной</h2>
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="#" class="text-white text-decoration-none text-uppercase tracking-widest border-bottom border-white pb-1">Telegram</a>
+                <a href="#" class="text-white text-decoration-none text-uppercase tracking-widest border-bottom border-white pb-1">GitHub</a>
+                <a href="#" class="text-white text-decoration-none text-uppercase tracking-widest border-bottom border-white pb-1">Email</a>
+            </div>
+            <p class="font-monospace small text-secondary mt-5 mb-0">© 2026 Дарья Прокопова. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
